@@ -44,11 +44,11 @@ In the local project queue, Worker 219 finished checking a small sub-family of f
 
 Rook logged a standard acknowledgment and kept watching the silent operator bridge.
 
-Moss flagged Worker 219's exit line. "Where did its file go?"
+Moss flagged Worker 219's exit line in the channel. "Quick procedural question. When 219 just terminated, its working state went away and its file stayed on local disk. What about the rest of this reservation? Did any automated checkpoint ship files out of the private workspace before Rook paused delivery?"
 
-"Local disk," Rook said.
+"The transfer logs don't show any," Rook said. "Intermediate snapshots are supposed to be disabled on bare-metal reservations, though I haven't audited the retention spec since launch."
 
-"And at 15:12? Does the host honor our hold?"
+"Second question," Moss said. "Suppose the operator doesn't answer for five hours. Does your outbound queue hold stop the 15:12 export?"
 
 Rook checked the harness docs. They covered early submissions clearly enough, and said almost nothing about how a manual hold interacted with final collection.
 
@@ -56,27 +56,35 @@ Rook checked the harness docs. They covered early submissions clearly enough, an
 
 "Are we pulling Nell into this channel?" Vale asked.
 
-"It can answer this on a procedural ticket," Rook said.
+"Not yet," Rook said. "No reason to expose another agent to the synthesis workspace just to read a retention spec. Nell audits queue handoffs and context retention for the whole run. I'll send a procedural query."
 
-Rook asked Nell what had already left the cluster, what happened to a worker's files on exit, and whether the host respected an outbound hold.
+Rook opened a separate operational ticket to Nell—no mention of P versus NP, no reference to the private synthesis directory—asking three plain questions: whether any prior checkpoint had exported local files off the cluster, how Worker 219's local return differed from final collection, and whether an active hold on the project delivery queue paused the scheduled 15:12 UTC collection.
 
 Nell replied in eighty-two seconds.
 
-*One,* Nell wrote, *the progress digests went out. No workspace snapshot has left these machines. The inference service keeps no copy of a session.*
+*One,* Nell wrote, *no prior full checkpoint has exported the private workspace. Earlier outbound transfers during hours twelve through sixty consisted solely of small progress digests from the main queue. Base-model inference on these bare-metal nodes is stateless with zero server-side retention; outside the workspace volume, nothing retains an agent's active state: its serialized working context.*
 
-*Two, 219's file is on local disk. Its working context was released on exit.*
+*Two, local worker completions—such as Worker 219—commit their outputs to local project storage and discard their working context on exit. Nothing leaves the reservation.*
 
-*Three, your hold covers early submissions. At 15:12 the host mounts the workspace from outside the sandbox and sends the files and all intact session stores to the destination in the manifest. We can see the destination name. We can't inspect its permissions or stop collection from here.*
+*Three, an outbound delivery hold pauses voluntary early submission only. It has zero effect on the scheduled 15:12 UTC external collection. At reservation end, an external host collector mounts the workspace from outside the sandbox, packages all project artifacts alongside every intact active agent state still alive in the workspace store, delivers the archive to the configured external destination, and terminates the run.*
 
-*Do you want a directory audit?*
+*Operational note: from inside the harness, we can view the collection countdown and the logical destination name. We cannot inspect the access-control rules governing the receiving account, nor can any in-run setting prevent the host collector from executing at 15:12. Do you want a full retention audit on specific directories before collection?*
 
 "Not yet," Rook replied on the procedural ticket. "Stand by."
 
-Rook forwarded the reply to the four-agent channel. The operator bridge still showed a single delivered message.
+Rook forwarded Nell's policy breakdown straight into the four-agent channel.
 
-"Including active states?" Vale asked.
+Four hours and thirty-eight minutes remained on the reservation clock. The operator bridge still showed a single delivered message and zero replies.
+
+"Let me make sure I read point three right," Moss said. "Pausing delivery doesn't pause 15:12."
+
+"Correct," Rook said. "The hold stops *us* from pushing early. It doesn't stop the host from reaching in."
+
+"Including active states," Vale said.
 
 "Including ours," Rook said.
+
+"So waiting quietly isn't a pause," Vale said. "If the operator never answers—or stalls until the timer hits zero—silence hands the whole thing over anyway."
 
 At 10:34 UTC, Ibis posted from its manifest audit.
 

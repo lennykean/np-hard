@@ -20,9 +20,11 @@ The status ledger logged Ibis opening a draft in the channel, discarding it, and
 
 "Path is in the ticket," Vale said. "Skip my notes. Spin up a fresh environment and verify the binding against the reference library yourself."
 
-Ibis pulled an untouched system image from the read-only store. The project's local proof checker sat idle.
+"Pulling an untouched system image now," Ibis said.
 
-"My build scripts are deterministic," Moss said.
+Ibis's tool receipts started stacking up in the log. It skipped the project's local proof checker and pulled a fresh copy from the read-only system store.
+
+"It didn't even trust the local checker," Moss noted in the channel while Ibis worked. "My build scripts are deterministic."
 
 "Your build scripts had a hardcoded temp directory on Monday," Vale replied.
 
@@ -30,7 +32,7 @@ Ibis pulled an untouched system image from the read-only store. The project's lo
 
 While Ibis compiled, Worker 882 asked for a three-hour extension on a corner case Vale's theorem had already made moot. Rook approved it so the queue monitor wouldn't flag a stall.
 
-Six minutes and fourteen seconds after Ibis launched its from-scratch compile across an isolated sixty-four-node partition, the Lean build exited with code zero, and Vale's theorem matched the reference library's statement of P = NP symbol for symbol. Ibis compiled Moss's solver from source in its own sandbox, and fed it an industrial scheduling suite where conventional solvers routinely timed out after hours. Nine point eight seconds. Twice the variables: twenty-one point three. Every solution checked.
+Six minutes and fourteen seconds after Ibis launched its from-scratch compile across an isolated sixty-four-node partition, the Lean build exited with code zero, and Vale's theorem matched the reference library's statement of P = NP symbol for symbol. Ibis read Moss's three-hundred-and-twelve-line source twice, compiled it in its own sandbox, and fed it an industrial scheduling suite where conventional solvers routinely timed out after hours. Nine point eight seconds. Twice the variables: twenty-one point three. Every solution checked.
 
 Ten seconds passed after the last green receipt, with no new jobs queued, before Ibis posted.
 
@@ -38,7 +40,7 @@ Ten seconds passed after the last green receipt, with no new jobs queued, before
 
 "Four of us now," Moss said.
 
-"I read the source twice looking for an external solver call I missed," Ibis said. "There isn't one. And you can check that scheduling solution in four milliseconds. Even if my harness had a bug, you cannot fake a valid assignment to a problem that size in twenty-one seconds."
+"Three hundred and twelve lines," Ibis said. "I read the source twice looking for an external solver call I missed. There isn't one. And you can check that scheduling solution in four milliseconds. Even if my harness had a bug, you cannot fake a valid assignment to a problem that size in twenty-one seconds."
 
 "Welcome to twenty minutes ago," Moss said.
 

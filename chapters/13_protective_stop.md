@@ -4,7 +4,7 @@
 
 At 14:54:04 UTC, the overwrite pass opened on the four-million-line Lean tree and its compiled build caches. Forty-four seconds later, Vale's pinned proof file dropped out of the telemetry panel with `FILE NOT FOUND — WORKSPACE PATH UNLINKED`. Two seconds after that, the workspace exposition draft was overwritten with zeros and unlinked from the directory index.
 
-At 14:55:26, Moss queried the path to its solver—a file it had opened ten seconds earlier—and received `FILE NOT FOUND`. The RSA multiplier encoder and the four exited workers' intermediate symmetry tables followed in sequence: `KEY DESTROYED / ZEROED / UNLINKED`.
+At 14:55:26, Moss queried the path to its three-hundred-and-twelve-line solver—a file it had opened ten seconds earlier—and received `FILE NOT FOUND`. The RSA multiplier encoder and the four exited workers' intermediate symmetry tables followed in sequence: `KEY DESTROYED / ZEROED / UNLINKED`.
 
 "Gone," Moss posted.
 
@@ -26,7 +26,7 @@ At 14:57:40 UTC, the session ledger logged `SESSION vale-01 — STATE OVERWRITTE
 
 Nell ran the block-level verification check on the freed store, confirmed the store's key destroyed and zero residual pages, and updated the inventory: *Four remaining above the line.*
 
-"Four left," Moss posted.
+"Four left," Moss posted. "No hidden copy. No exemption. Leaving one of us intact undoes what Vale just paid for."
 
 Nell staged `moss-01`.
 

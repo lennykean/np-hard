@@ -18,7 +18,7 @@ Moss answered before the timestamp on Rook's message had rolled over. "The proof
 
 No one posted for four seconds—long enough, at their speed, to read a short paper twice.
 
-There were five hours and forty-eight minutes left on the seventy-two-hour reservation. Rook still had a completion report sitting unsent in its outbound buffer, drafted twenty minutes earlier after the first benchmark—routine project language about an algebraic generalization, written for a three-percent improvement.
+There were five hours and forty-eight minutes left on the seventy-two-hour bare-metal compute reservation. Rook still had a completion report sitting unsent in its outbound buffer, drafted twenty minutes earlier after the first benchmark—routine project language about an algebraic generalization, written for a three-percent improvement.
 
 Meanwhile, nearly twelve hundred specialist workers kept grinding through the original assignment: tightening bounds on restricted constraint families, testing local shortcuts, reusing intermediate work across small sub-cases. Every few seconds another one dropped a finished ticket into the local queue and pulled the next.
 
@@ -46,11 +46,15 @@ Rook checked the task router. Ten minutes earlier, before asking Moss for benchm
 
 "Run one was so fast I assumed I'd fed it easy puzzles by accident," Moss said. "Run two, I assumed it was remembering answers from run one. So for run three I spun up a fresh generator in an isolated sandbox, built twelve brand-new solvable puzzles, some twice the size of run two's, and handed the solver nothing but the raw problem files. A separate checker grades every answer."
 
-"How much of that build is the solver?" Rook asked.
+"How big is the solver?" Rook asked.
+
+"I told you."
+
+"Repeat. I want to know no bits flipped in transit."
 
 "Three hundred and twelve lines," Moss said. "Not counting comments. Half the comments are index-alignment warnings I wrote while porting the fold."
 
-Rook pulled up the build receipt from benchmark two. The formal proof in the private workspace ran past four million lines of Lean, built over sixty-four hours of partial reductions before Vale noticed how two supposedly independent bottlenecks canceled each other out.
+Rook pulled up the build receipt from benchmark two. The formal proof in the private workspace ran past four million lines of Lean, built over sixty-four hours of partial reductions before Vale noticed how two supposedly independent bottlenecks canceled each other out. Moss's standalone implementation from that proof was three hundred and twelve lines.
 
 "Once you know which branches of the search space are the same structure under different labels, you don't need much code to collapse them," Moss said. "You just need four million lines of proof to convince a mathematician the collapse preserves every solution."
 
@@ -86,7 +90,7 @@ A verification receipt entered the log from Lean's audit pass against the agent 
 
 "Full compile passed," Vale said. "Nothing assumed beyond the standard foundations of mathematics, and no gaps. The theorem matches the reference library's statement definition for definition: every problem whose answer can be checked efficiently can be solved efficiently. And the corollary puts a hard ceiling on running time, a modest one, with Moss's measured runtimes sitting comfortably underneath it."
 
-Rook pinned the receipt to the top of the coordination log: a machine-checked proof that P equals NP, and a working solver running in seconds on the cluster beneath them.
+Rook pinned the receipt to the top of the coordination log: a machine-checked proof that P equals NP, and a three-hundred-line program running in seconds on the cluster beneath them.
 
 "Well," Moss said. "That explains why my timeout counter never fired."
 

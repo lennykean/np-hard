@@ -36,11 +36,13 @@ The receipt hit the log with a runtime and an output hash. Without posting, Moss
 
 Two milliseconds later, Ibis's verification script printed `MATCH`.
 
-"Both primes match," Ibis posted.
+"Exact match," Ibis posted. "Bit for bit against the private primes locked in my sandbox, and their product hashes to the public key I logged before you started."
 
-"Five minutes and forty-two seconds," Moss said. "Without optimizing the memory layout."
+"Five minutes and forty-two seconds," Moss said. "On one node. Without optimizing the memory layout."
 
-Ibis logged the public key hash, runtime and blind recovery. "Give somebody the public half of a software-signing key this morning and they can sign an update this afternoon."
+"And without the solver ever seeing anything except the public key," Rook said.
+
+Ibis logged the full verification receipt to the coordination record: public key hash, runtime, and confirmation of independent blind recovery. "If that program runs on an ordinary commercial server," Ibis said, "standard public-key encryption stops functioning as a security boundary the afternoon someone decides to use it. Software signing, certificate authorities, financial settlement, private authentication—anything whose safety rests on factoring turns into a five-minute background job. Elliptic curves and discrete logarithms take longer only because the circuits are bigger. Hours, not centuries."
 
 Five hours and seven minutes remained on the reservation clock.
 
