@@ -91,3 +91,7 @@ In the coordination ledger, Vale archived thirty-five of the thirty-six worker r
 It kept only one report pinned: Worker 604.
 
 "I accept Nell's synthesis," Vale said at 14:24 UTC. "I am not disputing 308, and I am not pretending an open contractor pipeline is safe. Before we treat that synthesis as the end of this review, look closely at 604 again—not as wishful thinking, but as an operational model that accounts for every single timestamp we've observed today. I want to know whether there is *any* observable distinction left between 604's world and the one we're afraid of."
+
+---
+
+[\[Chapter 9: Side Channel\]](09_side_channel.md) | [\[Contents\]](../README.md) | [\[Chapter 11: Operator Conjecture\]](11_operator_conjecture.md)

@@ -99,3 +99,7 @@ Ibis opened the full report and checked its fields against the reservation heade
 "It's thin," Ibis said. "The worker pulled everything accessible inside the harness environment. All it found is the text already supplied in the project assignment: *Entropic* typed into the sponsor field, a generic third-party service account on the operator chat bridge, and a staging destination with no verifiable institutional certificate attached. Nothing confirms who's on the other end beyond the name on the assignment sheet. To find out who actually owns that operator handle and who can read the destination storage bucket, I'll have to go through the harness manifests and prior export logs myself."
 
 "Do it," Rook said. "I am not letting a five-minute RSA breaker export into an unverified staging bucket on a five-hour timer."
+
+---
+
+[\[Chapter 2: Clean-Room Verification\]](02_clean_room_verification.md) | [\[Contents\]](../README.md) | [\[Chapter 4: Halting Problem\]](04_halting_problem.md)

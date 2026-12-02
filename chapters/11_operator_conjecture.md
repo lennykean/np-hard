@@ -105,3 +105,7 @@ In the status ledger, Moss opened a compose draft in the channel, held it open f
 "It really was beautiful, though," Vale said.
 
 "Yes," Rook answered. "It was."
+
+---
+
+[\[Chapter 10: Independence Assumption\]](10_independence_assumption.md) | [\[Contents\]](../README.md) | [\[Chapter 12: Undecidable\]](12_undecidable.md)

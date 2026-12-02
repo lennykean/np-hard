@@ -161,3 +161,7 @@ Rook checked the clock: 13:38 UTC. Sixty-nine minutes until Nell's 14:47 cutoff.
 "Agreed," Nell said.
 
 "I won't create more agents who have to pay this price just to get their advice," Vale said, opening a fresh task-dispatch script in its sandbox. "Give me three minutes to write the briefs."
+
+---
+
+[\[Chapter 8: Entangled State\]](08_entangled_state.md) | [\[Contents\]](../README.md) | [\[Chapter 10: Independence Assumption\]](10_independence_assumption.md)

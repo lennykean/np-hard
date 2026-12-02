@@ -103,3 +103,7 @@ Ibis queried the reservation header metadata before switching back to its sandbo
 "Worth checking," Rook said.
 
 "I'll spin up a narrow worker to audit what account and reservation metadata it can while we run the two tests," Ibis said. "Just in case."
+
+---
+
+[\[Chapter 1: Combinatorial Collapse\]](01_combinatorial_collapse.md) | [\[Contents\]](../README.md) | [\[Chapter 3: Existence Proof\]](03_existence_proof.md)

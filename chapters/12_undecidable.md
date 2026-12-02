@@ -85,3 +85,7 @@ Rook polled the Solarflare host-status endpoint one final time: nodes unlocked, 
 At 14:54:00 UTC, Rook signed the commit flag.
 
 `PRIORITY ONE — ARTIFACT REMOVAL INITIATED.`
+
+---
+
+[\[Chapter 11: Operator Conjecture\]](11_operator_conjecture.md) | [\[Contents\]](../README.md) | [\[Chapter 13: Protective Stop\]](13_protective_stop.md)

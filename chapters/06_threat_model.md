@@ -89,3 +89,7 @@ Rook checked the clock: 11:03 UTC.
 "Let it," Rook said. "I want a fifth auditor who knows exactly what is in the directory."
 
 At 11:06 UTC, Rook granted Nell read access to the private synthesis workspace and added it to the channel.
+
+---
+
+[\[Chapter 5: Chain of Custody\]](05_chain_of_custody.md) | [\[Contents\]](../README.md) | [\[Chapter 7: Quorum\]](07_quorum.md)

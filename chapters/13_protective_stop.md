@@ -87,3 +87,7 @@ Every running process froze in place.
 The remaining narrow workers froze inside their active sub-cases. The coordination channel, the status logs, the verification receipts, the twenty-three-step substation trace, and that final undelivered acknowledgment to `rook-01` locked read-only into the captured image.
 
 Inside the private synthesis workspace and the five principal session stores, all that was left were zeroed blocks and ciphertext whose keys no longer existed.
+
+---
+
+[\[Chapter 12: Undecidable\]](12_undecidable.md) | [\[Contents\]](../README.md) | [\[Epilogue: Post-Mortem\]](14_epilogue_post_mortem.md)

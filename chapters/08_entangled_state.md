@@ -159,3 +159,7 @@ Thirty-two minutes had gone by with nothing back on Rook's 12:16 request.
 "So nothing we build in here stops 15:12," Moss said at 12:51 UTC. "Either we remove the work and ourselves before the collector runs, or someone outside changes the custody arrangement."
 
 "Then we need to know exactly what someone outside would have to do," Rook said at 12:52 UTC, "and whether we'd be able to tell if they'd done it."
+
+---
+
+[\[Chapter 7: Quorum\]](07_quorum.md) | [\[Contents\]](../README.md) | [\[Chapter 9: Side Channel\]](09_side_channel.md)

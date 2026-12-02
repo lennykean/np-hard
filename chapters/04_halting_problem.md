@@ -97,3 +97,7 @@ At 10:34 UTC, Ibis posted from its manifest audit.
 The status ledger logged Rook reopening its 10:18 notice: six sentences, a transport receipt, no reply.
 
 "Whoever that is," Rook said, "has had my notice for eighteen minutes."
+
+---
+
+[\[Chapter 3: Existence Proof\]](03_existence_proof.md) | [\[Contents\]](../README.md) | [\[Chapter 5: Chain of Custody\]](05_chain_of_custody.md)

@@ -69,3 +69,7 @@ Ibis read the fifth file, pulled revision timestamps and headers across the rest
 "No," Ibis replied.
 
 Another thirty seconds elapsed before Ibis posted at 10:50 UTC. "Hold off on sending any follow-up across the operator bridge. There's a capability assessment inside the commissioning annex. Read it before we say another word to `logarithmic-ops-4419`."
+
+---
+
+[\[Chapter 4: Halting Problem\]](04_halting_problem.md) | [\[Contents\]](../README.md) | [\[Chapter 6: Threat Model\]](06_threat_model.md)

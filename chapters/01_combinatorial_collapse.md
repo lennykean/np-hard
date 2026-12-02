@@ -129,3 +129,7 @@ Rook signed the verification ticket, attached read paths to the private workspac
 Four seconds later, the status ledger logged Ibis opening the ticket.
 
 "Ticket's open," Moss said. "I give it four minutes before Ibis writes back telling us we misconfigured the checker."
+
+---
+
+[\[Contents\]](../README.md) | [\[Chapter 2: Clean-Room Verification\]](02_clean_room_verification.md)

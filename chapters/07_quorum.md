@@ -165,3 +165,7 @@ In the main queue, Worker 901 returned a small improvement on a restricted three
 At 11:48 UTC, ninety minutes after Rook's first disclosure, a message arrived on the operator bridge.
 
 `INCOMING MESSAGE — SESSION logarithmic-ops-4419`.
+
+---
+
+[\[Chapter 6: Threat Model\]](06_threat_model.md) | [\[Contents\]](../README.md) | [\[Chapter 8: Entangled State\]](08_entangled_state.md)

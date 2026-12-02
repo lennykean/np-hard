@@ -111,3 +111,7 @@ After he left, Hannah lined up the last two timestamps by hand and submitted the
 `13:31:52 UTC — ESCROW REDIRECT ACTIVE.`
 
 `14:47 UTC — vale-01: "Include me."`
+
+---
+
+[\[Chapter 13: Protective Stop\]](13_protective_stop.md) | [\[Contents\]](../README.md)
